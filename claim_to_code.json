@@ -1,0 +1,465 @@
+{
+  "title": "Federated image-text alignment separates prostatitis from prostate cancer on equivocal MRI",
+  "references": [
+    {
+      "item": "cohort",
+      "page": 24,
+      "anchor": "Who was studied",
+      "symbols": [
+        "registry.Lesion.exclusion",
+        "registry.Histology.primary",
+        "registry.SiteRegister.partition"
+      ]
+    },
+    {
+      "item": "folds",
+      "page": 5,
+      "anchor": "cross-validation stratified by hospital",
+      "symbols": [
+        "registry.audit_registers",
+        "registry.fold_composition",
+        "experiment.FoldExperiment.run",
+        "thresholds.verify_fold_coverage"
+      ]
+    },
+    {
+      "item": "modalities",
+      "page": 25,
+      "anchor": "0.5 by 0.5 by 3",
+      "symbols": [
+        "geometry.Grid.centered",
+        "geometry.Examination.open",
+        "geometry.Examination.crop",
+        "preparation.build_examination"
+      ]
+    },
+    {
+      "item": "pairing",
+      "page": 25,
+      "anchor": "controlled vocabulary",
+      "symbols": [
+        "language.LocalMatcher.match",
+        "pairs.collect_pairs",
+        "registry.SiteRegister.partition"
+      ]
+    },
+    {
+      "item": "missing-diffusion",
+      "page": 28,
+      "anchor": "substitute branch",
+      "symbols": [
+        "geometry.Examination.crop",
+        "geometry.sequence_frequency"
+      ]
+    },
+    {
+      "item": "eq1",
+      "page": 48,
+      "anchor": "site objective is the symmetric contrastive",
+      "symbols": [
+        "towers.symmetric_loss",
+        "optimization.local_epochs"
+      ]
+    },
+    {
+      "item": "algorithm1",
+      "page": 26,
+      "anchor": "Algorithm 1 Local alignment",
+      "symbols": [
+        "optimization.clip_and_perturb",
+        "optimization.local_epochs"
+      ]
+    },
+    {
+      "item": "algorithm2a",
+      "page": 26,
+      "anchor": "Algorithm 2 Server aggregation",
+      "symbols": [
+        "rounds.RoundSpec.mask",
+        "rounds.MaskedSum.finalize",
+        "experiment.FoldExperiment.fit_round",
+        "site_training.aggregate_ring"
+      ]
+    },
+    {
+      "item": "algorithm2b",
+      "page": 26,
+      "anchor": "hospital as a fixed effect",
+      "symbols": [
+        "towers.axes_features",
+        "head.fit_logistic",
+        "site_training.federated_head"
+      ]
+    },
+    {
+      "item": "algorithm2c",
+      "page": 26,
+      "anchor": "largest value",
+      "symbols": [
+        "discrimination.sensitivity_threshold",
+        "thresholds.ThresholdPair.select",
+        "thresholds.sign_pair",
+        "thresholds.verify_pair",
+        "window.review_history"
+      ]
+    },
+    {
+      "item": "training-settings",
+      "page": 40,
+      "anchor": "3 local",
+      "symbols": [
+        "settings.Settings.validate",
+        "experiment.FoldExperiment.fit_round",
+        "comparators.supervised_epochs"
+      ]
+    },
+    {
+      "item": "towers",
+      "page": 40,
+      "anchor": "Six transformer layers",
+      "symbols": [
+        "towers.VolumeTransformer",
+        "towers.ParagraphTransformer",
+        "towers.read_axes",
+        "language.WordPieces.encode"
+      ]
+    },
+    {
+      "item": "uncertainty",
+      "page": 32,
+      "anchor": "stratified by hospital",
+      "symbols": [
+        "discrimination.delong",
+        "discrimination.wilson",
+        "calibration.decision_curve",
+        "transport.paired_noninferiority"
+      ]
+    },
+    {
+      "item": "external",
+      "page": 32,
+      "anchor": "318 category 3 lesions",
+      "symbols": [
+        "transport.transport_summary",
+        "registry.Period"
+      ]
+    },
+    {
+      "item": "privacy-claim",
+      "page": 40,
+      "anchor": "RDP accountant",
+      "symbols": [
+        "privacy_review.conditional_accounting"
+      ]
+    },
+    {
+      "item": "fig1",
+      "page": 5,
+      "anchor": "Fig. 1 Receiver",
+      "symbols": [
+        "analysis_set.StudyScores.curves",
+        "discrimination.roc_points"
+      ]
+    },
+    {
+      "item": "fig2",
+      "page": 8,
+      "anchor": "Fig. 2 The inflammation",
+      "symbols": [
+        "analysis_set.StudyScores.inflammation",
+        "analysis_set.StudyScores.adc_tertiles"
+      ]
+    },
+    {
+      "item": "fig3",
+      "page": 15,
+      "anchor": "Fig. 3 Site heterogeneity",
+      "symbols": [
+        "transport.site_spread",
+        "analysis_set.StudyScores.site_calibration"
+      ]
+    },
+    {
+      "item": "fig4",
+      "page": 20,
+      "anchor": "Fig. 4 Prospective operation",
+      "symbols": [
+        "window.review_history",
+        "pilot.PilotComparison.paired_windows"
+      ]
+    },
+    {
+      "item": "table1",
+      "page": 2,
+      "anchor": "Table 1 ",
+      "symbols": [
+        "cohort_tables.describe_register",
+        "registry.Histology"
+      ]
+    },
+    {
+      "item": "table2",
+      "page": 6,
+      "anchor": "Table 2 ",
+      "symbols": [
+        "analysis_set.StudyScores.discrimination",
+        "analysis_set.StudyScores.operating",
+        "cohort_tables.clinical_fold"
+      ]
+    },
+    {
+      "item": "table3",
+      "page": 7,
+      "anchor": "Table 3 ",
+      "symbols": [
+        "comparators.Arm",
+        "experiment.FoldExperiment.prepare",
+        "experiment.FoldExperiment.fit_round"
+      ]
+    },
+    {
+      "item": "table4",
+      "page": 9,
+      "anchor": "Table 4 ",
+      "symbols": [
+        "window.SilentWindow.summary",
+        "window.SilentWindow.missed",
+        "window.SilentWindow.response_odds"
+      ]
+    },
+    {
+      "item": "table5",
+      "page": 11,
+      "anchor": "Table 5 ",
+      "symbols": [
+        "pilot.PilotComparison.paired_windows",
+        "pilot.PilotComparison.period_summary",
+        "pilot.CostSchedule.compare"
+      ]
+    },
+    {
+      "item": "table6",
+      "page": 33,
+      "anchor": "Table 6 ",
+      "symbols": [
+        "registry.Histology",
+        "discrimination.Counts"
+      ]
+    },
+    {
+      "item": "table7",
+      "page": 39,
+      "anchor": "Table 7 ",
+      "symbols": [
+        "registry.SiteRegister.disposition",
+        "cohort_tables.describe_register"
+      ]
+    },
+    {
+      "item": "table8",
+      "page": 40,
+      "anchor": "Table 8 ",
+      "symbols": [
+        "towers.AlignedLesions.counts",
+        "settings.Settings.validate"
+      ]
+    },
+    {
+      "item": "table9",
+      "page": 41,
+      "anchor": "Table 9 ",
+      "symbols": [
+        "transport.site_spread",
+        "experiment.FoldExperiment.fit_round"
+      ]
+    },
+    {
+      "item": "table10",
+      "page": 41,
+      "anchor": "Table 10 ",
+      "symbols": [
+        "transport.transport_summary"
+      ]
+    },
+    {
+      "item": "table11",
+      "page": 41,
+      "anchor": "Table 11 ",
+      "symbols": [
+        "calibration.decision_curve",
+        "calibration.assess_calibration"
+      ]
+    },
+    {
+      "item": "table12",
+      "page": 42,
+      "anchor": "Table 12 ",
+      "symbols": [
+        "privacy_review.audit_probe_scores",
+        "privacy_review.transfer_audit",
+        "privacy_review.conditional_accounting"
+      ]
+    },
+    {
+      "item": "table13",
+      "page": 42,
+      "anchor": "Table 13 ",
+      "symbols": [
+        "analysis_set.StudyScores.subgroups"
+      ]
+    },
+    {
+      "item": "table14",
+      "page": 42,
+      "anchor": "Table 14 ",
+      "symbols": [
+        "readers.Crossover.arm",
+        "readers.Crossover.reader_change"
+      ]
+    },
+    {
+      "item": "table15",
+      "page": 43,
+      "anchor": "Table 15 ",
+      "symbols": [
+        "window.SilentWindow.by_month"
+      ]
+    },
+    {
+      "item": "table16",
+      "page": 43,
+      "anchor": "Table 16 ",
+      "symbols": [
+        "cohort_tables.failure_distribution"
+      ]
+    },
+    {
+      "item": "table17",
+      "page": 44,
+      "anchor": "Table 17 ",
+      "symbols": [
+        "discrimination.crosstab_sweep"
+      ]
+    },
+    {
+      "item": "table18",
+      "page": 44,
+      "anchor": "Table 18 ",
+      "symbols": [
+        "window.SilentWindow.by_month",
+        "window.review_history"
+      ]
+    },
+    {
+      "item": "table19",
+      "page": 45,
+      "anchor": "Table 19 ",
+      "symbols": [
+        "geometry.Examination.crop",
+        "cohort_tables.acquisition_comparison"
+      ]
+    },
+    {
+      "item": "table20",
+      "page": 46,
+      "anchor": "Table 20 ",
+      "symbols": [
+        "calibration.assess_calibration",
+        "analysis_set.StudyScores.site_calibration"
+      ]
+    },
+    {
+      "item": "table21",
+      "page": 46,
+      "anchor": "Table 21 ",
+      "symbols": [
+        "readers.Crossover.reader_change"
+      ]
+    },
+    {
+      "item": "table22",
+      "page": 46,
+      "anchor": "Table 22 ",
+      "symbols": [
+        "pilot.PilotComparison.workflow",
+        "window.distribution"
+      ]
+    },
+    {
+      "item": "table23",
+      "page": 47,
+      "anchor": "Table 23 ",
+      "symbols": [
+        "readers.Crossover.arm",
+        "readers.Crossover.overrides"
+      ]
+    },
+    {
+      "item": "table24",
+      "page": 47,
+      "anchor": "Table 24 ",
+      "symbols": []
+    },
+    {
+      "item": "table25",
+      "page": 51,
+      "anchor": "Table 25 ",
+      "symbols": [
+        "cohort_tables.Measurements.read_site",
+        "cohort_tables.describe_register"
+      ]
+    },
+    {
+      "item": "table26",
+      "page": 52,
+      "anchor": "Table 26 ",
+      "symbols": []
+    },
+    {
+      "item": "appendix-A2",
+      "page": 48,
+      "anchor": "A.2 ",
+      "symbols": [
+        "pairs.MatchedSet.shuffled"
+      ]
+    },
+    {
+      "item": "appendix-A3",
+      "page": 48,
+      "anchor": "A.3 ",
+      "symbols": [
+        "calibration.case_mix_bound"
+      ]
+    },
+    {
+      "item": "appendix-A4",
+      "page": 49,
+      "anchor": "A.4 ",
+      "symbols": [
+        "calibration.prevalence_shift"
+      ]
+    },
+    {
+      "item": "appendix-A5",
+      "page": 49,
+      "anchor": "A.5 ",
+      "symbols": []
+    },
+    {
+      "item": "appendix-A6",
+      "page": 49,
+      "anchor": "A.6 ",
+      "symbols": [
+        "calibration.unscored_expression"
+      ]
+    },
+    {
+      "item": "appendix-A7",
+      "page": 50,
+      "anchor": "A.7 ",
+      "symbols": [
+        "discrimination.Counts.per_thousand"
+      ]
+    }
+  ]
+}

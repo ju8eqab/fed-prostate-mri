@@ -1,0 +1,6 @@
+FROM python:3.13.7-slim
+WORKDIR study
+COPY pyproject.toml study.yaml ./
+COPY lesion_alignment ./lesion_alignment
+RUN python -m pip install --no-cache-dir .
+ENTRYPOINT ["lesion-alignment"]

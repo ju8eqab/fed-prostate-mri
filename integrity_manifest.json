@@ -1,0 +1,196 @@
+{
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "bytes": 449,
+      "file": "NOTICE.txt",
+      "sha256": "55cb13ea056ae3d6fd252f244c3693412889c4a7f34f4fc91b5eb5fbc978e724"
+    },
+    {
+      "bytes": 683,
+      "file": "README.md",
+      "sha256": "eca415bd4b3277c4b294c6e3398a6e6bc2ba149aeab7f9e9b3f34a3552e3727c"
+    },
+    {
+      "bytes": 10239,
+      "file": "claim_to_code.json",
+      "sha256": "906070d38c32d66856899784f4eb609c5718d115a64991e5d92e16949774f69e"
+    },
+    {
+      "bytes": 308,
+      "file": "code/.pre-commit-config.yaml",
+      "sha256": "e0f1fffb7c350dd0abd9c4768c4b515d427c7bd003d2f3a96ed95f9eb2dd1916"
+    },
+    {
+      "bytes": 188,
+      "file": "code/Containerfile",
+      "sha256": "56b8fb806c4fee003050b0384dad2f59c3549c00b2a0ca8b2a74596f9f45e816"
+    },
+    {
+      "bytes": 53,
+      "file": "code/development-requirements.txt",
+      "sha256": "c85679b6689c816a06411a6c1d836f1e77d5f5369e153b0645f8f75828fe0476"
+    },
+    {
+      "bytes": 107,
+      "file": "code/environment.yml",
+      "sha256": "80ca03ee8d5b210fd7455bae68957fead221367dad67a72eaeaecd3012157498"
+    },
+    {
+      "bytes": 66,
+      "file": "code/lesion_alignment/__init__.py",
+      "sha256": "55476f1027f0ef520db692406cb0c5781a111e0e0663f13b06270639cd6511bc"
+    },
+    {
+      "bytes": 10093,
+      "file": "code/lesion_alignment/analysis_set.py",
+      "sha256": "7dabfaef3c0feadc0f5953ba0d2369244002d4788a28c1b8e9cd8b0677b00661"
+    },
+    {
+      "bytes": 3278,
+      "file": "code/lesion_alignment/artifacts.py",
+      "sha256": "9dfe7ee80a00acc3da7a7ce77d8522c1eacfbb9be05553075a49db8f5fce6083"
+    },
+    {
+      "bytes": 6988,
+      "file": "code/lesion_alignment/calibration.py",
+      "sha256": "438d4f590d6a2e14292286dff2870d04f0b513a313baa2cc4642b538b2c29f65"
+    },
+    {
+      "bytes": 11850,
+      "file": "code/lesion_alignment/cli.py",
+      "sha256": "5abf88ba3123aa5f2815d759fbcb16dbe08588dd95018de69449ba9a0d324e97"
+    },
+    {
+      "bytes": 7723,
+      "file": "code/lesion_alignment/cohort_tables.py",
+      "sha256": "4c5cd913930a9f2dedd609ac1051493d77905201423bc9441b46df0d2320cd68"
+    },
+    {
+      "bytes": 3763,
+      "file": "code/lesion_alignment/comparators.py",
+      "sha256": "592bc557cc9d7720a7a898100034e41a0f1c6b9c22f3fabe2042ce106f8db444"
+    },
+    {
+      "bytes": 7858,
+      "file": "code/lesion_alignment/discrimination.py",
+      "sha256": "f08cc791c9cd4d7027a7ada1b686518279f9c2a86bbae5b46c03c4054cf3c74f"
+    },
+    {
+      "bytes": 13309,
+      "file": "code/lesion_alignment/experiment.py",
+      "sha256": "5b8f405f6d883140d4a38f8f966e76f520be96471b3c1b7e960521b65064339e"
+    },
+    {
+      "bytes": 8404,
+      "file": "code/lesion_alignment/geometry.py",
+      "sha256": "78ecd3d038a556e50ec3339ebe695586e04e9644f9c1b6073a87154531de32a8"
+    },
+    {
+      "bytes": 6316,
+      "file": "code/lesion_alignment/head.py",
+      "sha256": "cad99a3130e937e0cc83779f3d00e9ef44e713ccc89a0e242bcc5aee53327300"
+    },
+    {
+      "bytes": 5276,
+      "file": "code/lesion_alignment/language.py",
+      "sha256": "96e80a7fe231ddc1ea529c8da8c448234ae337f113f66ab1bad88971b04124f1"
+    },
+    {
+      "bytes": 2906,
+      "file": "code/lesion_alignment/optimization.py",
+      "sha256": "fd0513ee543ca509f0867d5825f3e64e74872764de6396f9b96909fcd4b485e8"
+    },
+    {
+      "bytes": 5591,
+      "file": "code/lesion_alignment/pairs.py",
+      "sha256": "be84ccb93dec76c8eaecad43db1656fc1d698eb4922cd51c025096c9d1615d87"
+    },
+    {
+      "bytes": 7900,
+      "file": "code/lesion_alignment/pilot.py",
+      "sha256": "b23014f1a1eb2b516f07e96cba8eddef36d9a3342124eed8f5abfb1a723eb4fc"
+    },
+    {
+      "bytes": 8044,
+      "file": "code/lesion_alignment/preparation.py",
+      "sha256": "1491eb0b395ab5cc77058ffa5746c365d0b5ee64a25627ba3582c4555a7a58c7"
+    },
+    {
+      "bytes": 3287,
+      "file": "code/lesion_alignment/privacy_review.py",
+      "sha256": "d76e0e4c2f5ee6882019e69018e00036d19847701d97666eee777cde1baff26d"
+    },
+    {
+      "bytes": 6793,
+      "file": "code/lesion_alignment/readers.py",
+      "sha256": "6cd6f351415724b753420815c3b488563f1e3c824ef9108bdc218664956acc51"
+    },
+    {
+      "bytes": 8752,
+      "file": "code/lesion_alignment/registry.py",
+      "sha256": "509f78a8f095316e247b930066c8955461420b1f05004f1734578e635f6aa453"
+    },
+    {
+      "bytes": 6035,
+      "file": "code/lesion_alignment/rounds.py",
+      "sha256": "c3567ab2541f5d8404b37f3479134b568082d109ecec835a9dd13635759a8ff9"
+    },
+    {
+      "bytes": 4557,
+      "file": "code/lesion_alignment/settings.py",
+      "sha256": "fdef9ac4827bb018bc376efc2e8691960551515527821eac200d06a67307c2a7"
+    },
+    {
+      "bytes": 9909,
+      "file": "code/lesion_alignment/site_training.py",
+      "sha256": "7d281cf73563964d5835f1538438da85e8e19301fe13315977bf1f43a1802234"
+    },
+    {
+      "bytes": 5288,
+      "file": "code/lesion_alignment/thresholds.py",
+      "sha256": "9b3e8bfc0f10b23be04928e8d06a60d2b158e18139d4a570b9b7338f4943183b"
+    },
+    {
+      "bytes": 8413,
+      "file": "code/lesion_alignment/towers.py",
+      "sha256": "fb243636e9e6f573b03c6287b1a51a0c92f52e9516ccfd7c3b66deccd15191f3"
+    },
+    {
+      "bytes": 5242,
+      "file": "code/lesion_alignment/transport.py",
+      "sha256": "466273d30cf904cba73d9e04a132b7b11a1ba4466d0743f24819aab6986d765d"
+    },
+    {
+      "bytes": 9966,
+      "file": "code/lesion_alignment/window.py",
+      "sha256": "79631c5aa31875c3514338742abb76a2979d45e0fa5b2cc1736e5cd7b3b41661"
+    },
+    {
+      "bytes": 913,
+      "file": "code/pyproject.toml",
+      "sha256": "e10b99c49c3f931771cb1130ce902341ea72ea8764c83a0532e66fee54384d40"
+    },
+    {
+      "bytes": 663,
+      "file": "code/study.yaml",
+      "sha256": "a1cfdf1705f83b31ef364ccff8d35d3b6afc820d798fc88651fe79271c293600"
+    },
+    {
+      "bytes": 35,
+      "file": "dataset_urls.txt",
+      "sha256": "68e9829685007ea1c91de44d3a71a559552c8542adefeb2ef82c313e3732a2a4"
+    },
+    {
+      "bytes": 493,
+      "file": "experiments.json",
+      "sha256": "926af1d27e7d8e35f89b4a774c3da020da2c167d8e7b6b0dd74f4e6a151f75aa"
+    },
+    {
+      "bytes": 280,
+      "file": "verification_report.json",
+      "sha256": "6d9a82a6189c6667005a096141bbf3247b3115af60242962cde0e22d89a94d00"
+    }
+  ],
+  "self_excluded": "integrity_manifest.json"
+}

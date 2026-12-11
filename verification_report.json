@@ -1,0 +1,14 @@
+{
+  "configuration": "code/study.yaml",
+  "model_parameters": {
+    "image": 11387904,
+    "report": 22002432
+  },
+  "manuscript_references_checked": 51,
+  "python_modules_parsed": 26,
+  "commands_loaded": [
+    "lesion-alignment",
+    "prepare-lesion",
+    "site-training"
+  ]
+}

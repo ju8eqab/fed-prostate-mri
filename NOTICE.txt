@@ -1,0 +1,5 @@
+PI-CAI public training and development dataset, version 2.0. Zenodo record 6624726. License: CC BY-NC 4.0. Dataset creators and attribution are listed in the official record in dataset_urls.txt.
+
+PyTorch, NumPy and SciPy retain their respective BSD-style licenses. PyYAML retains its MIT license. Full notices accompany the respective distributions.
+
+MetaImage format specification, Insight Toolkit. https://docs.itk.org/en/latest/learn/metaio.html
